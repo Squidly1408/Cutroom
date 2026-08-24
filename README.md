@@ -26,6 +26,12 @@ npm run build    # type-check + production build to dist/
 npm run preview  # serve the production build locally
 ```
 
+`npm run build` produces a single self-contained `dist/index.html` (JS/CSS
+inlined via `vite-plugin-singlefile`), so it can be opened directly —
+double-click, or drag into a browser — with no server required, the same
+as the original single-file app. `npm run preview` also works if you'd
+rather serve it.
+
 ## Project layout
 
 ```
