@@ -3,6 +3,7 @@ import { useProjectStore } from '../store/projectStore';
 import { useUiStore } from '../store/uiStore';
 import { saveProjectFile, readProjectFile } from '../lib/projectFile';
 import type { AspectRatio } from '../types';
+import Logo from './Logo';
 
 interface Props {
   onExport: () => void;
@@ -49,7 +50,7 @@ export default function TopBar({ onExport }: Props) {
   return (
     <div id="topbar">
       <div className="brand">
-        <div className="mark" />
+        <Logo className="mark" />
         Cutroom <small>local editor</small>
       </div>
       <div className="field">
