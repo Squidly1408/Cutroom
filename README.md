@@ -27,10 +27,14 @@ npm run preview  # serve the production build locally
 ```
 
 `npm run build` produces a single self-contained `dist/index.html` (JS/CSS
-inlined via `vite-plugin-singlefile`), so it can be opened directly —
-double-click, or drag into a browser — with no server required, the same
-as the original single-file app. `npm run preview` also works if you'd
-rather serve it.
+inlined via `vite-plugin-singlefile`). Asset URLs are built for deployment
+at **https://squidly1408.github.io/apps/Cutroom/** (see `base` in
+`vite.config.ts`) — upload the contents of `dist/` to that path. `npm run
+preview` serves it locally from that same subpath for a pre-upload check.
+
+Deploying somewhere else? Change the `base` constant at the top of
+`vite.config.ts` to match — `'./'` makes `dist/index.html` fully portable
+(openable directly via file://, or served from any path).
 
 ## Project layout
 
