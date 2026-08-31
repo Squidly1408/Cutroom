@@ -1,3 +1,5 @@
+![Cutroom Banner](./.github/banner.png)
+
 # Cutroom
 
 A fully local, in-browser video editor. Nothing is uploaded — everything
